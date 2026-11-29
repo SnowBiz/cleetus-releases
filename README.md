@@ -102,6 +102,20 @@ covers engine setup and the optional SDK runtime installer.
 
 Update checks offer an explicit download and install choice; nothing installs silently. Account access, model usage, native toolchains and third-party charges remain separate.
 
+## What's in this repository
+
+| Path | Contents |
+| --- | --- |
+| [Releases](https://github.com/SnowBiz/cleetus-releases/releases) | Builds with `SHA256SUMS`: the IDE (`ide-v`), the CLI (`cli-v`), the VS Code extension (`v`) and web previews (`web-v`). Cleetus Core beta releases will appear here too |
+| [`docs/beta/`](docs/beta/GETTING-STARTED.md) | Cleetus Core beta: getting started, troubleshooting, FAQ and known limits |
+| [`docs/`](docs/README.md) | Guides for the IDE, CLI and VS Code extension, also published on [cleetus.dev](https://cleetus.dev/docs/) |
+| `Casks/`, `Formula/` | The Homebrew tap used by `brew tap snowbiz/cleetus` |
+| `docs/licenses/` | License texts |
+
+## Get help
+
+Email [support@adaptivebase.app](mailto:support@adaptivebase.app). Beta testers can also send feedback from the iPhone app or the Core command line. To report a security issue, follow [cleetus.dev/.well-known/security.txt](https://cleetus.dev/.well-known/security.txt).
+
 ## Licensing and availability
 
 Apache-licensed Cleetus extension portions keep their accompanying license and notices. Covered Cleetus IDE builds identify their proprietary portions under the Preview License, which permits personal and commercial use without a software license fee; future editions or services may charge prospectively. Existing Apache rights and already-granted preview builds aren't retroactively relicensed or charged.
